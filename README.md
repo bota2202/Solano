@@ -4,6 +4,15 @@
 
 O jogo procura atualizações sozinho ao abrir: quando sai uma versão nova, ele baixa, troca o arquivo e reabre. O save fica guardado à parte e não se perde.
 
+## Novidades da 1.3.7
+- A dificuldade do modo história é escolhida ao criar o jogo salvo e fica fixa.
+- Nova aba STATUS no hangar, e as abas foram reorganizadas.
+- Naves e itens rebalanceados: Praga, Escama da Serpente, Bastião, Gêmea, Geada e Ferrão.
+- Uma nova transição antes da fase final do Nyxargoth.
+- A Singularidade agora alcança os cantos, e Umbra ficou mais fácil.
+- O mapa mostra os tipos recomendados para cada planeta.
+- Correções: entrada do Dragão de Gelo, nave aparecendo no fundo dos menus e pesquisa de equipamentos.
+
 ## Novidades da 1.3.2
 - Avatar: a esquiva volta a ter a recarga normal.
 
