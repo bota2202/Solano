@@ -4,6 +4,17 @@
 
 O jogo procura atualizações sozinho ao abrir: quando sai uma versão nova, ele baixa, troca o arquivo e reabre. O save fica guardado à parte e não se perde.
 
+## Novidades da 1.4.0
+- Efeitos dos elementos: o tipo principal da nave aplica um efeito (Queimadura, Hipotermia, Eletrocutado, Infectado, Iluminado, Aflição, Confuso e Fortalecido). Naves de um tipo só aplicam com força total.
+- Poder elemental: nova melhoria na loja e um galho novo na árvore, o ELEMENTOS.
+- Árvore de habilidades maior: o nível de piloto vai do 0 ao 50 e há nós novos em todos os galhos. A árvore foi zerada e os pontos devolvidos.
+- Duas naves novas na loja: ORÁCULO (Psíquico) e COLOSSO (Metal).
+- Gemas com passivas novas: Auréola, Estopim, Ar Gelado e Relâmpago.
+- Modo infinito bem mais difícil, com grandes saltos nas ondas 30, 50, 100, 150 e 200.
+- Aba STATUS com muito mais informação, e o Guia ganhou as páginas EFEITOS e ELEMENTOS (com a tabela completa de fraquezas).
+- Na lista de naves, o painel só troca quando você clica em outra nave.
+- Correções: a Serpente de Plasma não sai mais da arena, a Queimadura não soma bônus duas vezes, e a Bússola conta o boneco de chefe da Sala de Treino.
+
 ## Novidades da 1.3.7
 - A dificuldade do modo história é escolhida ao criar o jogo salvo e fica fixa.
 - Nova aba STATUS no hangar, e as abas foram reorganizadas.
