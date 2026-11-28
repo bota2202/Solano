@@ -4,6 +4,15 @@
 
 O jogo procura atualizações sozinho ao abrir: quando sai uma versão nova, ele baixa, troca o arquivo e reabre. O save fica guardado à parte e não se perde.
 
+## Novidades da 1.5.0
+- Cada nave agora tem a própria arma: lança-chamas, raio contínuo, escopeta, canhão, laser de precisão, tiro carregado, bumerangue, prisma, raio do céu, tiros teleguiados e outras. A cadência muda o tempo entre os disparos e os canhões mudam o tamanho da arma.
+- Builds bem mais variadas: naves boas contra chefe, contra enxame, de controle, de sobrevivência e de velocidade.
+- Armas pesadas mostram o número do dano em cada golpe.
+- Nova página ARMAS no Guia.
+- Efeitos rebalanceados: o Fortalecido não limpa mais a tela, a Hipotermia demora mais para congelar, e o Iluminado e o Eletrocutado passam a usar o DPS da nave.
+- Gema de Nyxargoth: +20% nos elementos da nave (antes eram +30%).
+- Corrigido: naves com cadência muito alta atiravam menos do que deviam.
+
 ## Novidades da 1.4.0
 - Efeitos dos elementos: o tipo principal da nave aplica um efeito (Queimadura, Hipotermia, Eletrocutado, Infectado, Iluminado, Aflição, Confuso e Fortalecido). Naves de um tipo só aplicam com força total.
 - Poder elemental: nova melhoria na loja e um galho novo na árvore, o ELEMENTOS.
