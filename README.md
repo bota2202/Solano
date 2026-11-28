@@ -4,6 +4,10 @@
 
 O jogo procura atualizações sozinho ao abrir: quando sai uma versão nova, ele baixa, troca o arquivo e reabre. O save fica guardado à parte e não se perde.
 
+## Novidades da 1.5.2
+- Poderes que caem: agora são Ímã, Drones e Câmera Lenta (os mais comuns), Fúria, Escudo e Vida Extra (a mais rara). Tiro em leque, rápido, perfurante, teleguiado e ricochete saíram: as armas das naves já fazem esse papel.
+- Vigia: o laser acerta até 3 inimigos, causa +40% em chefes e elites, e o som ficou mais baixo.
+
 ## Novidades da 1.5.0
 - Cada nave agora tem a própria arma: lança-chamas, raio contínuo, escopeta, canhão, laser de precisão, tiro carregado, bumerangue, prisma, raio do céu, tiros teleguiados e outras. A cadência muda o tempo entre os disparos e os canhões mudam o tamanho da arma.
 - Builds bem mais variadas: naves boas contra chefe, contra enxame, de controle, de sobrevivência e de velocidade.
