@@ -4,6 +4,11 @@
 
 O jogo procura atualizações sozinho ao abrir: quando sai uma versão nova, ele baixa, troca o arquivo e reabre. O save fica guardado à parte e não se perde.
 
+## Novidades da 1.9.0
+- **Inglês e espanhol!** O jogo detecta o idioma do sistema na primeira vez e dá para trocar em OPÇÕES > IDIOMA. Tudo traduzido, inclusive a história.
+- Nova abertura do estúdio **SKYRELIC**, com estrela cadente.
+- Tela de carregamento refeita na identidade nova.
+
 ## Novidades da 1.8.1
 
 - **Versão para celular (Android):** o jogo foi adaptado para toque.
