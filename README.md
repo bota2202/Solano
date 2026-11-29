@@ -4,6 +4,15 @@
 
 O jogo procura atualizações sozinho ao abrir: quando sai uma versão nova, ele baixa, troca o arquivo e reabre. O save fica guardado à parte e não se perde.
 
+## Novidades da 1.6.0
+
+- **Identidade visual nova:** o jogo ganhou um visual próprio, em pixel art cósmico com um toque mítico. Mudaram o cenário (nebulosa pontilhada, estrelas e planetas no fundo), as naves, os inimigos (cada tipo mantém sua cor), os tiros inimigos, os menus, o hangar, o bestiário e o HUD com molduras douradas.
+- **HUD que some quando atrapalha:** os painéis de pontos, poderes e vidas ficam transparentes quando um inimigo, um tiro ou a sua nave está atrás deles.
+- **Equipamentos redesenhados:** cada acessório tem seu próprio ícone em pixel art, e as gemas foram redesenhadas no mesmo estilo.
+- **Mapa:** os dois fragmentos continuam marcados nos planetas onde foram encontrados, mesmo depois de se fundirem.
+- **Tela cheia:** agora ocupa a tela inteira em qualquer resolução, sem cortar nas laterais.
+- A jogabilidade, o balanceamento e o progresso salvo continuam iguais.
+
 ## Novidades da 1.5.2
 - Poderes que caem: agora são Ímã, Drones e Câmera Lenta (os mais comuns), Fúria, Escudo e Vida Extra (a mais rara). Tiro em leque, rápido, perfurante, teleguiado e ricochete saíram: as armas das naves já fazem esse papel.
 - Vigia: o laser acerta até 3 inimigos, causa +40% em chefes e elites, e o som ficou mais baixo.
