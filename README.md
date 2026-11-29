@@ -4,6 +4,12 @@
 
 O jogo procura atualizações sozinho ao abrir: quando sai uma versão nova, ele baixa, troca o arquivo e reabre. O save fica guardado à parte e não se perde.
 
+## Novidades da 1.9.1
+- Na primeira vez que abre, o jogo pergunta o idioma (dá para trocar depois nas Opções).
+- A tela cheia fica salva.
+- Jogos salvos protegidos contra edição (os saves antigos são convertidos sozinhos).
+- Ajustes no menu de Opções e na escolha de dificuldade.
+
 ## Novidades da 1.9.0
 - **Inglês e espanhol!** O jogo detecta o idioma do sistema na primeira vez e dá para trocar em OPÇÕES > IDIOMA. Tudo traduzido, inclusive a história.
 - Nova abertura do estúdio **SKYRELIC**, com estrela cadente.
