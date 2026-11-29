@@ -4,6 +4,16 @@
 
 O jogo procura atualizações sozinho ao abrir: quando sai uma versão nova, ele baixa, troca o arquivo e reabre. O save fica guardado à parte e não se perde.
 
+## Novidades da 1.8.1
+
+- **Versão para celular (Android):** o jogo foi adaptado para toque.
+  - **Combate:** um analógico aparece onde você encosta o dedo. Por padrão, a nave atira na direção do dedo enquanto você segura, como o mouse no PC; dá para trocar por tiro automático ou dois analógicos. Esquiva, poder e pausa ficam em botões nas laterais da tela, sem tampar a ação.
+  - **Menus:** tocar clica, arrastar rola as listas e segurar mostra detalhes. O botão voltar do Android funciona.
+  - **Opções do celular:** botões grandes, modo canhoto, vibração e gráficos leve ou completo (a engrenagem fica na pausa e no título).
+  - **Desempenho:** no celular, as músicas são compostas fora da partida e ficam salvas, e o modo leve deixa o jogo mais rápido.
+- **Avatar redesenhado:** a nave do Avatar ganhou o visual em pixel art, com asas pontilhadas e o olho vermelho.
+- Alguns textos (Modo Boss, missão final e Guia) não revelam mais nomes da história antes da hora.
+
 ## Novidades da 1.7.0
 
 - **Cutscenes redesenhadas:** onze cenas da história ganharam desenhos novos em pixel art, no mesmo estilo do resto do jogo: Cosmo e Caos, os filhos do Caos, a família na cabine, o alerta no hangar, a gema sobre o Hexarca caído, a forja de Hefesto com o ciclope ferreiro, a voz, o espaço rasgado, a volta para casa, o despertar do Caos e a Lia criança no vidro.
