@@ -4,6 +4,14 @@
 
 O jogo procura atualizações sozinho ao abrir: quando sai uma versão nova, ele baixa, troca o arquivo e reabre. O save fica guardado à parte e não se perde.
 
+## Novidades da 1.7.0
+
+- **Cutscenes redesenhadas:** onze cenas da história ganharam desenhos novos em pixel art, no mesmo estilo do resto do jogo: Cosmo e Caos, os filhos do Caos, a família na cabine, o alerta no hangar, a gema sobre o Hexarca caído, a forja de Hefesto com o ciclope ferreiro, a voz, o espaço rasgado, a volta para casa, o despertar do Caos e a Lia criança no vidro.
+- **Interface das cutscenes:** moldura dourada, caixa de fala com o nome de quem fala, cartão de capítulo na fonte de títulos e retratos com moldura nova.
+- **Acabamento:** todas as cenas ganharam as cores da identidade visual nova, com pontilhado e brilho de estrelas no lugar das brasas.
+- **Nyxargoth:** quando ele fala, aparece só a silhueta dele.
+- As falas, o progresso salvo e a jogabilidade continuam iguais.
+
 ## Novidades da 1.6.1
 
 - **Fonte nova nos títulos:** letras finas com serifa, em marfim e dourado, nos títulos das telas, no menu principal, nos nomes das naves e dos planetas e no banner de início de fase. Algumas letras do texto comum também ganharam um traço mais clássico.
