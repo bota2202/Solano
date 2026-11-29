@@ -4,6 +4,12 @@
 
 O jogo procura atualizações sozinho ao abrir: quando sai uma versão nova, ele baixa, troca o arquivo e reabre. O save fica guardado à parte e não se perde.
 
+## Novidades da 1.6.1
+
+- **Fonte nova nos títulos:** letras finas com serifa, em marfim e dourado, nos títulos das telas, no menu principal, nos nomes das naves e dos planetas e no banner de início de fase. Algumas letras do texto comum também ganharam um traço mais clássico.
+- **Logo novo:** SOLANO na fonte nova, com um pequeno sol dentro do primeiro O.
+- **Ícone novo:** o .exe, a janela e a barra de tarefas agora mostram o sol dentro de um anel dourado.
+
 ## Novidades da 1.6.0
 
 - **Identidade visual nova:** o jogo ganhou um visual próprio, em pixel art cósmico com um toque mítico. Mudaram o cenário (nebulosa pontilhada, estrelas e planetas no fundo), as naves, os inimigos (cada tipo mantém sua cor), os tiros inimigos, os menus, o hangar, o bestiário e o HUD com molduras douradas.
