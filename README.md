@@ -4,6 +4,10 @@
 
 O jogo procura atualizações sozinho ao abrir: quando sai uma versão nova, ele baixa, troca o arquivo e reabre. O save fica guardado à parte e não se perde.
 
+## Novidades da 1.9.3
+- Jogando com controle, as dicas na tela mostram os botões do controle (A, B, Y, LB/RB...).
+- Aviso de controle conectado/desconectado; desconectar no meio da partida pausa o jogo.
+
 ## Novidades da 1.9.2
 - Créditos da tela de título agora mostram **SKYRELIC**.
 - Agora também no itch.io: https://skyrelic-games.itch.io/solano
