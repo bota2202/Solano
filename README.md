@@ -4,6 +4,12 @@
 
 O jogo procura atualizações sozinho ao abrir: quando sai uma versão nova, ele baixa, troca o arquivo e reabre. O save fica guardado à parte e não se perde.
 
+## Novidades da 1.9.4
+- HIPOTERMIA (gelo): cada inimigo só pode ser congelado de novo 13 s depois.
+- Umbra (planeta 7): menos escura, tiros inimigos 30% menores e HUD sempre legível.
+- Árvore: RICOCHETE saiu; no lugar entrou CAÇA-ELITE (+15% de dano em elites).
+- Avatar com o desenho novo em todas as telas.
+
 ## Novidades da 1.9.3
 - Jogando com controle, as dicas na tela mostram os botões do controle (A, B, Y, LB/RB...).
 - Aviso de controle conectado/desconectado; desconectar no meio da partida pausa o jogo.
