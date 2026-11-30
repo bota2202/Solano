@@ -4,6 +4,11 @@
 
 O jogo procura atualizações sozinho ao abrir: quando sai uma versão nova, ele baixa, troca o arquivo e reabre. O save fica guardado à parte e não se perde.
 
+## Novidades da 1.9.9
+- Recarga dos poderes nunca fica abaixo de 50% do tempo original, com todos os bônus somados.
+- MESTRE DO PODER (árvore): agora -25% de recarga (antes era 2x mais rápido).
+- Oráculo: recarga do Presságio passou para 60 s.
+
 ## Novidades da 1.9.8
 - Recarga dos poderes de invencibilidade aumentada: Aurora 60 s, Colosso 80 s e Oráculo 30 s.
 
