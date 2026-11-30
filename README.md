@@ -4,6 +4,11 @@
 
 O jogo procura atualizações sozinho ao abrir: quando sai uma versão nova, ele baixa, troca o arquivo e reabre. O save fica guardado à parte e não se perde.
 
+## Novidades da 1.9.7
+- Esquiva: recarga base de 1 s (0,8 s com a loja no máximo) e mínimo absoluto de 0,65 s com todos os bônus.
+- Planeta dos menus agora é sólido (não dá mais para ver o fundo através dele).
+- Missões: rolagem suave com a rodinha do mouse e barra de rolagem arrastável.
+
 ## Novidades da 1.9.6
 - Aurora: os feixes de luz não apagam mais os tiros inimigos.
 
