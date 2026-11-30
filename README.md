@@ -4,6 +4,9 @@
 
 O jogo procura atualizações sozinho ao abrir: quando sai uma versão nova, ele baixa, troca o arquivo e reabre. O save fica guardado à parte e não se perde.
 
+## Novidades da 1.9.8
+- Recarga dos poderes de invencibilidade aumentada: Aurora 60 s, Colosso 80 s e Oráculo 30 s.
+
 ## Novidades da 1.9.7
 - Esquiva: recarga base de 1 s (0,8 s com a loja no máximo) e mínimo absoluto de 0,65 s com todos os bônus.
 - Planeta dos menus agora é sólido (não dá mais para ver o fundo através dele).
