@@ -4,6 +4,10 @@
 
 O jogo procura atualizações sozinho ao abrir: quando sai uma versão nova, ele baixa, troca o arquivo e reabre. O save fica guardado à parte e não se perde.
 
+## Novidades da 1.9.2
+- Créditos da tela de título agora mostram **SKYRELIC**.
+- Agora também no itch.io: https://skyrelic-games.itch.io/solano
+
 ## Novidades da 1.9.1
 - Na primeira vez que abre, o jogo pergunta o idioma (dá para trocar depois nas Opções).
 - A tela cheia fica salva.
