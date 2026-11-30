@@ -4,6 +4,9 @@
 
 O jogo procura atualizações sozinho ao abrir: quando sai uma versão nova, ele baixa, troca o arquivo e reabre. O save fica guardado à parte e não se perde.
 
+## Novidades da 1.9.6
+- Aurora: os feixes de luz não apagam mais os tiros inimigos.
+
 ## Novidades da 1.9.5 (equilíbrio)
 - Várias naves atiram mais devagar e cada tiro bate mais forte (mesmo dano por segundo): Pioneira, Geada, Aurora, Abismo, Bastião, Forja, Colosso e, um pouco, Gêmea, Oráculo, Órbita e Cometa.
 - Praga: mais lenta e 15% menos dano por segundo.
