@@ -4,6 +4,9 @@
 
 O jogo procura atualizações sozinho ao abrir: quando sai uma versão nova, ele baixa, troca o arquivo e reabre. O save fica guardado à parte e não se perde.
 
+## Novidades da 1.10.0
+- Novo visual do Nyxargoth na batalha: corpo preto obsidiana, bordas vermelhas pulsando e as gemas em destaque.
+
 ## Novidades da 1.9.9
 - Recarga dos poderes nunca fica abaixo de 50% do tempo original, com todos os bônus somados.
 - MESTRE DO PODER (árvore): agora -25% de recarga (antes era 2x mais rápido).
