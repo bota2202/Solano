@@ -4,6 +4,13 @@
 
 O jogo procura atualizações sozinho ao abrir: quando sai uma versão nova, ele baixa, troca o arquivo e reabre. O save fica guardado à parte e não se perde.
 
+## Novidades da 1.9.5 (equilíbrio)
+- Várias naves atiram mais devagar e cada tiro bate mais forte (mesmo dano por segundo): Pioneira, Geada, Aurora, Abismo, Bastião, Forja, Colosso e, um pouco, Gêmea, Oráculo, Órbita e Cometa.
+- Praga: mais lenta e 15% menos dano por segundo.
+- Abismo: bem mais lenta e com muito mais dano por tiro.
+- Arco-Íris não perfura mais.
+- CANHÃO PESADO (árvore): a cada 30 disparos sai um tiro gigante de 6x dano.
+
 ## Novidades da 1.9.4
 - HIPOTERMIA (gelo): cada inimigo só pode ser congelado de novo 13 s depois.
 - Umbra (planeta 7): menos escura, tiros inimigos 30% menores e HUD sempre legível.
