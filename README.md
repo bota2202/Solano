@@ -4,7 +4,7 @@
 
 O jogo procura atualizações sozinho ao abrir: quando sai uma versão nova, ele baixa, troca o arquivo e reabre. O save fica guardado à parte e não se perde.
 
-© 2026 Otávio (bota2202) — Skyrelic. Todos os direitos reservados. O SOLANO (código, arte, música e história) não pode ser copiado, modificado ou redistribuído sem autorização.
+© 2026 Otávio Saturnino — Skyrelic. Todos os direitos reservados. O SOLANO (código, arte, música e história) não pode ser copiado, modificado ou redistribuído sem autorização.
 
 ## Novidades da 1.10.0
 - Novo visual do Nyxargoth na batalha: corpo preto obsidiana, bordas vermelhas pulsando e as gemas em destaque.
