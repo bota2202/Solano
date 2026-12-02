@@ -6,6 +6,13 @@ O jogo procura atualizações sozinho ao abrir: quando sai uma versão nova, ele
 
 © 2026 Otávio Saturnino — Skyrelic. Todos os direitos reservados. O SOLANO (código, arte, música e história) não pode ser copiado, modificado ou redistribuído sem autorização.
 
+## Novidades da 1.11.0 (grande equilíbrio)
+- Todas as naves foram rebalanceadas com um robô de testes: nenhuma fica mais "apagada" contra chefes, e cada chefe tem uma nave mais forte diferente.
+- Cada nave ganhou identidade: Cometa com a maior cadência do jogo, Colosso e Vigia lentos e pesados, Brasa forte de perto, Aurora mais ágil.
+- Pioneira virou a coringa (+30% de cadência). Avatar: sem perda de cadência e +25% de dano.
+- Olho do Eclipse: +30% de dano só depois de 6 s sem levar dano. Estilhaço: +15%.
+- Trocar de nave zera a recarga do poder.
+
 ## Novidades da 1.10.0
 - Novo visual do Nyxargoth na batalha: corpo preto obsidiana, bordas vermelhas pulsando e as gemas em destaque.
 
