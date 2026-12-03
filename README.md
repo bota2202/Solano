@@ -6,6 +6,24 @@ O jogo procura atualizações sozinho ao abrir: quando sai uma versão nova, ele
 
 © 2026 Otávio Saturnino — Skyrelic. Todos os direitos reservados. O SOLANO (código, arte, música e história) não pode ser copiado, modificado ou redistribuído sem autorização.
 
+## Novidades da 1.12.0
+
+- Acessórios refeitos: cada um agora tem um papel claro.
+- Lente Partida: 35% de chance de dividir, e as cópias atravessam inimigos.
+- Ferrão: +10% de chance de crítico, e o veneno do crítico ficou mais forte.
+- Bateria de Reserva: o poder recarrega 25% mais rápido.
+- Filtro Ácido: +25% de poder elemental em todos os elementos.
+- Coroa da Colmeia: 4 abelhas, com mais dano.
+- Elo Gêmeo: o clone dura 3 s, com 75% do dano.
+- Núcleo Gravitacional: +20% de moedas, sem perder poderes.
+- Bigorna de Bolso: +2 vidas.
+- Capa do Ceifador: escudo a cada 15 abates.
+- Coração de Gelo: congela por 3 s, e a primeira vida perdida em cada fase volta.
+- Bobina Tesla: descarga a cada 4 s, com área maior.
+- Placa da Sentinela: bloqueia um golpe a cada 20 s.
+- Asa do Dragão e Escama da Serpente: dano maior.
+- Chip Adaptativo: tiros pouco efetivos agora valem 0,75x (antes 1x).
+
 ## Novidades da 1.11.1
 - Correção: uma nave de testes que não devia aparecer foi removida.
 
