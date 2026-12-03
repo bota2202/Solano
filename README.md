@@ -6,6 +6,9 @@ O jogo procura atualizações sozinho ao abrir: quando sai uma versão nova, ele
 
 © 2026 Otávio Saturnino — Skyrelic. Todos os direitos reservados. O SOLANO (código, arte, música e história) não pode ser copiado, modificado ou redistribuído sem autorização.
 
+## Novidades da 1.11.1
+- Correção: uma nave de testes que não devia aparecer foi removida.
+
 ## Novidades da 1.11.0 (grande equilíbrio)
 - Todas as naves foram rebalanceadas com um robô de testes: nenhuma fica mais "apagada" contra chefes, e cada chefe tem uma nave mais forte diferente.
 - Cada nave ganhou identidade: Cometa com a maior cadência do jogo, Colosso e Vigia lentos e pesados, Brasa forte de perto, Aurora mais ágil.
